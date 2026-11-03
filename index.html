@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — RUANG BACA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+
+</head>
+<body>
+  <header id="navbar"></header>
+  <main>
+    <!-- HERO -->
+    <section class="wrap hero">
+      <div>
+        <span class="kicker">Your World of Knowledge</span>
+        <h1>Dunia Menyimpan Lebih Banyak <em>Rahasia.</em></h1>
+        <p>Temukan pengetahuan, cerita, dan fakta menarik yang mungkin belum pernah kamu ketahui.</p>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="katalog.html">Jelajahi Buku →</a>
+          <a class="btn btn-outline" href="about.html">Kenali RUANG BACA</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <span class="ring r1"></span><span class="ring r2"></span>
+        <div class="big">Dunia Menyimpan<br>Lebih Banyak<br><em style="font-style:italic">Rahasia.</em></div>
+      </div>
+    </section>
+
+    <!-- DISCOVERY OF THE DAY -->
+    <section class="wrap home-section"><div id="discovery"></div></section>
+
+    <!-- BUKU PILIHAN -->
+    <section class="wrap home-section">
+      <span class="kicker">Kurasi Minggu Ini</span>
+      <h2 class="section-title">Buku Pilihan</h2>
+      <p class="muted">Empat judul yang layak kamu baca lebih dulu.</p>
+      <div class="grid-books" id="bukuPilihan"></div>
+    </section>
+
+    <!-- BUKU POPULER -->
+    <section class="wrap home-section">
+      <span class="kicker">Paling Dicintai Pembaca</span>
+      <h2 class="section-title">Buku Populer</h2>
+      <div class="grid-books" id="bukuPopuler"></div>
+    </section>
+
+    <!-- KATEGORI -->
+    <section class="wrap home-section">
+      <span class="kicker">Empat Genre Utama</span>
+      <h2 class="section-title">Kategori Koleksi</h2>
+      <p class="muted">Satu sistem kategori untuk buku digital maupun fisik.</p>
+      <div class="genre-grid" id="genreGrid"></div>
+    </section>
+
+    <!-- KOLEKSI FISIK -->
+    <section class="wrap home-section">
+      <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:.6rem">
+        <div>
+          <span class="kicker">Koleksi Nyata</span>
+          <h2 class="section-title">Buku Fisik</h2>
+        </div>
+        <a class="btn btn-outline btn-sm" href="buku-fisik.html">Lihat Semua →</a>
+      </div>
+      <div class="grid-books" id="fisikRingkas"></div>
+    </section>
+
+    <!-- FUN FACT + CTA -->
+    <section class="wrap home-section">
+      <div class="split">
+        <div class="panel">
+          <span class="kicker">Fun Fact</span>
+          <p class="funfact" id="funFact" style="margin-top:.6rem"></p>
+          <small class="muted">Berganti otomatis setiap beberapa detik ✨</small>
+        </div>
+        <div class="panel" style="text-align:center">
+          <h2 class="section-title">Mulai Perjalanan Membacamu</h2>
+          <p class="muted">Satu halaman hari ini, seribu rahasia besok.</p>
+          <a class="btn btn-primary" href="register.html" style="margin-top:1rem">Daftar Gratis</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <div id="toast"></div>
+  <script src="js/core.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

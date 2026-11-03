@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aturan Perpustakaan — RUANG BACA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+
+</head>
+<body>
+  <header id="navbar"></header>
+  <main class="page">
+    <div class="wrap">
+      <span class="kicker">Ketentuan Resmi</span>
+      <h1 class="section-title">Aturan Perpustakaan &amp; Dasar Hukum</h1>
+
+      <section class="panel" style="margin-top:1.4rem">
+        <span class="kicker">Aturan Internal</span>
+        <ul style="line-height:2.1;margin:.6rem 0 0 1.2rem">
+          <li>Satu nomor HP hanya untuk satu akun.</li>
+          <li>Buku hanya dikelola oleh admin.</li>
+          <li>Pengguna tidak boleh mengunggah buku sembarangan.</li>
+          <li>Peminjaman mengikuti ketentuan durasi, denda, dan persetujuan admin.</li>
+          <li>Data pribadi pengguna dijaga dan tidak dibagikan.</li>
+          <li>Komentar yang tidak pantas dapat dihapus oleh pemiliknya atau admin.</li>
+          <li>Koleksi digital harus memiliki izin distribusi yang sesuai.</li>
+        </ul>
+      </section>
+
+      <section class="panel" style="margin-top:1.4rem">
+        <span class="kicker">Dasar Hukum (Referensi Umum)</span>
+        <ul style="line-height:2.1;margin:.6rem 0 0 1.2rem">
+          <li><b>UU Nomor 28 Tahun 2014</b> tentang Hak Cipta — perlindungan karya cipta termasuk buku digital.</li>
+          <li><b>UU Nomor 27 Tahun 2022</b> tentang Pelindungan Data Pribadi — pengelolaan data pribadi pengguna.</li>
+          <li><b>UU Nomor 11 Tahun 2008 jo. UU Nomor 19 Tahun 2016</b> tentang Informasi dan Transaksi Elektronik (ITE) — sistem elektronik dan transaksi digital.</li>
+          <li><b>PP Nomor 71 Tahun 2019</b> tentang Penyelenggaraan Sistem dan Transaksi Elektronik.</li>
+        </ul>
+        <div class="note-box" style="margin-top:1rem">
+          ℹ️ Penyebutan di atas adalah referensi umum untuk pembelajaran, bukan nasihat hukum. Untuk penggunaan publik, konsultasikan dengan ahli hukum yang kompeten.
+        </div>
+      </section>
+
+      <section class="panel" style="margin-top:1.4rem">
+        <span class="kicker">Keterbatasan Keamanan Versi Ini</span>
+        <p style="line-height:1.75;margin-top:.6rem">
+          Website ini adalah <b>prototipe</b> yang menyimpan data di <b>localStorage browser</b>. Dengan demikian:
+          semua aturan keamanan (login, hash kata sandi, pemblokiran akun) masih berupa <b>simulasi di sisi klien</b>
+          dan <b>bukan perlindungan sungguhan</b> untuk website publik. Data dapat dilihat atau diubah oleh pemilik perangkat,
+          tidak berlaku lintas perangkat, dan tidak memiliki enkripsi server. Versi produksi membutuhkan backend,
+          basis data server, HTTPS, dan server-side authorization.
+        </p>
+      </section>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <div id="toast"></div>
+  <script src="js/core.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

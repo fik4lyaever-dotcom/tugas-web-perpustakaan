@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Buku — RUANG BACA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+
+</head>
+<body>
+  <header id="navbar"></header>
+  <main class="page">
+    <div class="wrap">
+      <span class="kicker">Jelajahi Koleksi</span>
+      <h1 class="section-title">Katalog Buku</h1>
+      <p class="muted">Cari, saring, dan urutkan seluruh koleksi RUANG BACA.</p>
+
+      <div class="toolbar">
+        <input class="search" id="searchInput" type="search" placeholder="🔍 Cari judul, deskripsi, genre...">
+        <select class="sort" id="sortSelect">
+          <option value="populer">Urutkan: Paling Disukai</option>
+          <option value="selesai">Urutkan: Paling Banyak Selesai</option>
+          <option value="judul">Urutkan: Judul A–Z</option>
+          <option value="halaman">Urutkan: Halaman Tercepat</option>
+        </select>
+      </div>
+      <div class="toolbar" style="margin-top:-0.4rem">
+        <div class="filter-pills" id="genrePills"></div>
+      </div>
+      <div class="toolbar" style="margin-top:-0.4rem">
+        <div class="filter-pills" id="koleksiPills">
+          <button class="pill" data-v="semua">Semua Buku</button>
+          <button class="pill" data-v="digital">Digital</button>
+          <button class="pill" data-v="fisik">Fisik</button>
+        </div>
+        <span class="muted" id="katalogCount" style="margin-left:auto"></span>
+      </div>
+
+      <div class="grid-books" id="katalogGrid"></div>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <div id="toast"></div>
+  <script src="js/core.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/katalog.js"></script>
+</body>
+</html>

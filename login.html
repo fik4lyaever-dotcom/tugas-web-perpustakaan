@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk — RUANG BACA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+
+</head>
+<body>
+  <header id="navbar"></header>
+  <main class="page">
+    <div class="auth-card">
+      <span class="kicker">Selamat Datang Kembali</span>
+      <h1 style="margin-top:.4rem">Masuk</h1>
+      <p class="muted" style="margin-bottom:.6rem">Satu nomor HP = satu akun.</p>
+      <form id="loginForm" novalidate>
+        <label for="hp">Nomor HP</label>
+        <input id="hp" name="hp" inputmode="tel" placeholder="08xxxxxxxxxx" required>
+        <label for="password">Kata Sandi</label>
+        <input id="password" name="password" type="password" placeholder="••••••••" required>
+        <div class="form-error" id="formError"></div>
+        <button class="btn btn-primary" style="width:100%;margin-top:.8rem" type="submit">Masuk</button>
+      </form>
+      <p style="margin-top:1rem;font-size:.9rem" class="muted">Belum punya akun? <a href="register.html" style="color:var(--accent);font-weight:600">Daftar di sini</a>.</p>
+      <div class="note-box">
+        🔐 Kata sandi disimpan sebagai <i>hash</i> di localStorage. Ini adalah <b>simulasi autentikasi untuk prototipe</b> — tidak memberikan keamanan setara sistem berbasis server, jangan gunakan kata sandi akun sungguhan.
+      </div>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <div id="toast"></div>
+  <script src="js/core.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
