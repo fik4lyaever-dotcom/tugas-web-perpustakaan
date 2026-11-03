@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk Admin — Admin RUANG BACA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+
+</head>
+<body data-page="login">
+  <div class="admin-login">
+    <div class="auth-card" style="margin:0;width:100%">
+      <span class="kicker">Panel Admin</span>
+      <h1 style="margin-top:.4rem">Masuk Admin</h1>
+      <p class="muted">Area khusus pengelola RUANG BACA.</p>
+      <form id="adminLoginForm" novalidate>
+        <label for="username">Username</label>
+        <input id="username" name="username" required autocomplete="username">
+        <label for="password">Kata Sandi</label>
+        <input id="password" name="password" type="password" required autocomplete="current-password">
+        <div class="form-error" id="adminError"></div>
+        <button class="btn btn-primary" style="width:100%;margin-top:.8rem" type="submit">Masuk Panel</button>
+      </form>
+      <p class="muted" style="margin-top:1rem;font-size:.85rem">Demo: username <b>admin</b> · kata sandi <b>admin123</b></p>
+      <div class="note-box">🔐 Sesi admin tersimpan di sessionStorage browser dan hilang saat tab ditutup. Ini simulasi untuk prototipe.</div>
+      <p style="margin-top:1rem;font-size:.88rem"><a href="../index.html" style="color:var(--accent);font-weight:600">← Kembali ke situs</a></p>
+    </div>
+  </div>
+  <div id="toast"></div>
+  <script src="../js/core.js"></script>
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
