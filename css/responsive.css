@@ -1,0 +1,28 @@
+
+/* RUANG BACA — responsive.css (mobile-first) */
+@media (max-width: 900px){
+  .hero{grid-template-columns:1fr}
+  .hero-art{min-height:240px}
+  .detail{grid-template-columns:1fr}
+  .detail .cover{max-width:280px;margin:auto}
+  .split{grid-template-columns:1fr}
+  .discovery{grid-template-columns:1fr}
+  .discovery .cover{max-width:200px}
+  .foot-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width: 720px){
+  .nav-links{position:fixed;inset:0 0 auto 0;top:64px;background:var(--bg);
+    flex-direction:column;align-items:stretch;padding:1rem 1.2rem 1.4rem;gap:.3rem;
+    border-bottom:1.5px solid var(--line);transform:translateY(-130%);transition:transform .35s;
+    box-shadow:var(--shadow);margin-left:0;z-index:49}
+  .nav-links.open{transform:translateY(0)}
+  .nav-links a{padding:.8rem 1rem;font-size:1rem}
+  .burger{display:grid}
+  .nav-actions{margin-left:auto}
+  .page{padding:1.6rem 0 3rem}
+  .stat-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-books{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem}
+  .book-body h3{font-size:.98rem}
+  .foot-inner{grid-template-columns:1fr}
+  .reader-bar .btn{flex:1}
+}
