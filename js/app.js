@@ -1,4 +1,3 @@
-
 /* ============================================================
    RUANG BACA — app.js
    Navbar, footer, tema, kartu buku, Discovery of the Day,
